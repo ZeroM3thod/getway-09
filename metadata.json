@@ -1,0 +1,6 @@
+{
+  "name": "Payment Gateway Integration Kit",
+  "description": "Production-ready Node.js integration code, cryptographic signing helpers, webhook verification, and interactive API console for Pay-in, Payout, Query, and Balance endpoints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

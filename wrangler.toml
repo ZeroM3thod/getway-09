@@ -1,0 +1,21 @@
+name = "paywallet"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[vars]
+PAYMENT_API_BASE_URL = "https://xsapi.aeeapi.com"
+PAYMENT_SIGN_TYPE = "MD5"
+PAYMENT_CALLBACK_BASE_URL = "https://deposit.tixhub.win"
+
+# Set secrets in Cloudflare Pages Dashboard -> Settings -> Environment variables (Encrypted):
+#   PAYMENT_MERCHANT_NO
+#   PAYMENT_SIGNING_KEY
+#   PAYMENT_RSA_PRIVATE_KEY       (only if PAYMENT_SIGN_TYPE = "RSA")
+#   PAYMENT_RSA_SYSTEM_PUBLIC_KEY (only if PAYMENT_SIGN_TYPE = "RSA")
+#
+# Bind KV namespace in Cloudflare Pages Dashboard -> Settings -> Functions -> KV namespace bindings:
+#   Variable name: WALLET_KV
+# Or uncomment below with your real KV namespace ID when deploying via Wrangler CLI:
+# [[kv_namespaces]]
+# binding = "WALLET_KV"
+# id = "YOUR_KV_NAMESPACE_ID"
