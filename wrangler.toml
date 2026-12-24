@@ -5,7 +5,7 @@ compatibility_date = "2026-12-01"
 [vars]
 PAYMENT_API_BASE_URL = "https://xsapi.aeeapi.com"
 PAYMENT_SIGN_TYPE = "MD5"
-PAYMENT_CALLBACK_BASE_URL = "https://deposit.tixhub.win"
+PAYMENT_CALLBACK_BASE_URL = "https://getway-09.pages.dev"
 
 # Set secrets in Cloudflare Pages Dashboard -> Settings -> Environment variables (Encrypted):
 #   PAYMENT_MERCHANT_NO
