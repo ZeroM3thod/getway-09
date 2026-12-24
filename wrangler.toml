@@ -19,3 +19,6 @@ PAYMENT_CALLBACK_BASE_URL = "https://deposit.tixhub.win"
 # [[kv_namespaces]]
 # binding = "WALLET_KV"
 # id = "YOUR_KV_NAMESPACE_ID"
+[[kv_namespaces]]
+binding = "paywallet-kv"
+id = "a8787ba3b8524e2d93b65f82a9970d96"
